@@ -4,6 +4,8 @@ This repository develops and publishes a PrairieLearn element for entering and g
 
 ## Instructors
 
+For implicit equations in the form `0 = f(...)` or `f(...) = 0`, the preferred approach is to show the fixed side of the equation in the question, collect the residual `f(...)` with `pl-symbolic-input`, and grade it in `server.py` with [plutil's implicit-equation equivalence checker](https://github.com/SybelBlue/plutil/blob/main/docs/guide/implicit-equations.md). The checker compares the real zero sets of the submitted and expected residuals over the specified region.
+
 Vendor the standalone element from the generated `release` branch:
 
 ```sh
